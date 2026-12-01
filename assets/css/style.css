@@ -276,3 +276,4 @@ tr[hidden] { display: none; }
 }
 :root[data-theme="dark"] .page-hero.centered { background: #1a2c42; }
 :root[data-theme="dark"] .page-hero.centered h1 { color: #8cc4ff; }
+.page-hero.centered .progress { max-width: 420px; margin-left: auto; margin-right: auto; }
