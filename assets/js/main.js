@@ -174,16 +174,34 @@ document.addEventListener("DOMContentLoaded", () => {
   // Accesso: pulsante nella testata
   const areaLink = document.querySelector('.header-inner a.btn-small[href$="area-studente.html"]');
   let loginBtn = null;
+  let loginItem = null;
   function setHeaderLabel() {
     if (!loginBtn) return;
     const s = readJSON(SESSION_KEY, null);
-    loginBtn.textContent = s ? "Ciao, " + s.nome : "Accedi";
+    const label = s ? "Ciao, " + s.nome : "Accedi";
+    loginBtn.textContent = label;
+    if (loginItem) loginItem.textContent = label;
   }
   if (areaLink) {
     loginBtn = document.createElement("a");
     loginBtn.className = "btn btn-small btn-outline";
     loginBtn.href = areaLink.getAttribute("href").replace("area-studente.html", "accedi.html");
     areaLink.before(loginBtn);
+
+    // Su telefono i due pulsanti finiscono dentro il menu
+    const menu = document.getElementById("menu");
+    if (menu) {
+      [loginBtn, areaLink].forEach((btn) => {
+        const li = document.createElement("li");
+        li.className = "nav-extra";
+        const a = document.createElement("a");
+        a.href = btn.getAttribute("href");
+        a.textContent = btn.textContent;
+        li.appendChild(a);
+        menu.appendChild(li);
+        if (btn === loginBtn) loginItem = a;
+      });
+    }
     setHeaderLabel();
   }
 
