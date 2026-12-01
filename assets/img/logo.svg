@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Corso di Inglese">
+  <!-- Fumetto (dialogo) -->
+  <path d="M10 6h44a8 8 0 0 1 8 8v26a8 8 0 0 1-8 8H30l-12 10v-10h-8a8 8 0 0 1-8-8V14a8 8 0 0 1 8-8z" fill="#1f4e8c"/>
+  <!-- Sottolineatura accento -->
+  <rect x="18" y="38" width="28" height="4" rx="2" fill="#e8a33d"/>
+  <!-- Sigla -->
+  <text x="32" y="32" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="800" fill="#ffffff" letter-spacing="1">EN</text>
+</svg>
