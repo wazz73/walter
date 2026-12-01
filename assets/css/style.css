@@ -264,3 +264,8 @@ tr[hidden] { display: none; }
 
 /* Intestazione di pagina centrata */
 .page-hero.centered { text-align: center; }
+.page-hero.centered h1 { color: #3d8fe0; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .page-hero.centered h1 { color: #8cc4ff; }
+}
+:root[data-theme="dark"] .page-hero.centered h1 { color: #8cc4ff; }
