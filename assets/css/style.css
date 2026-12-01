@@ -261,3 +261,6 @@ tr[hidden] { display: none; }
   .unit-layout { display: block; }
   details { display: block; }
 }
+
+/* Intestazione di pagina centrata */
+.page-hero.centered { text-align: center; }
