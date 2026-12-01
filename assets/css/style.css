@@ -263,9 +263,16 @@ tr[hidden] { display: none; }
 }
 
 /* Intestazione di pagina centrata */
-.page-hero.centered { text-align: center; }
-.page-hero.centered h1 { color: #3d8fe0; }
+.page-hero.centered {
+  text-align: center;
+  background: #e3f0fc;
+  min-height: 60vh;
+  display: flex; align-items: center; justify-content: center;
+}
+.page-hero.centered h1 { color: #2f7fd0; font-size: clamp(2.2rem, 6vw, 3.4rem); }
 @media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .page-hero.centered { background: #1a2c42; }
   :root:not([data-theme="light"]) .page-hero.centered h1 { color: #8cc4ff; }
 }
+:root[data-theme="dark"] .page-hero.centered { background: #1a2c42; }
 :root[data-theme="dark"] .page-hero.centered h1 { color: #8cc4ff; }
